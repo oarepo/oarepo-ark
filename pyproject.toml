@@ -29,8 +29,8 @@ tests = [
     "pytest-invenio>=3.0.0",  # real InvenioRDM app, database and search in the tests
 ]
 # just for our git workflows, should be removed if it becomes invenio-ark
-oarepo14 = [
-    "oarepo[rdm]>=14,<15",
+oarepo15 = [
+    "oarepo[rdm]>=15.0.0a1,<16",
 ]
 
 [project.entry-points."invenio_base.api_apps"]
