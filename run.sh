@@ -29,7 +29,7 @@ export UV_EXTRA_INDEX_URL="${UV_EXTRA_INDEX_URL:-https://gitlab.cesnet.cz/api/v4
 export PIP_EXTRA_INDEX_URL="${PIP_EXTRA_INDEX_URL:-https://gitlab.cesnet.cz/api/v4/projects/1408/packages/pypi/simple}"
 
 # oarepo-cli versions to use (a pip version specifier).
-OAREPO_CLI_VERSION="${OAREPO_CLI_VERSION:->=14,<15}"
+OAREPO_CLI_VERSION="${OAREPO_CLI_VERSION:->=15.0.0.dev0,<16}"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TOOLS_DIR="${SCRIPT_DIR}/.tools"
