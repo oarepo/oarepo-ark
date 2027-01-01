@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "oarepo-ark"
-version = "2.0.0a1"
+version = "2.0.0"
 description = "ARK (Archival Resource Key) minting and resolution for Invenio / OARepo repositories"
 readme = "README.md"
 license = "MIT"
@@ -30,7 +30,7 @@ tests = [
 ]
 # just for our git workflows, should be removed if it becomes invenio-ark
 oarepo15 = [
-    "oarepo[rdm]>=15.0.0a1,<16",
+    "oarepo[rdm]>=14.2.8,<16.0.0",
 ]
 
 [project.entry-points."invenio_base.api_apps"]
