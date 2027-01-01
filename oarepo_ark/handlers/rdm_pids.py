@@ -100,7 +100,7 @@ class ARKPIDProvider(PIDProvider):
         return current_ark.compute_ark(record)
 
     @classmethod
-    def is_enabled(cls, app: Flask) -> bool:  # ty: ignore[invalid-method-override] - RDM calls it with the app
+    def is_enabled(cls, app: Flask) -> bool:  # ty: ignore[incompatible-method-override] - RDM calls it with the app
         """Return whether a NAAN is configured."""
         return bool(app.config.get("ARK_NAAN"))
 

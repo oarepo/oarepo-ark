@@ -147,7 +147,7 @@ class ARKHandler:
 
     def get_blade(self, record: Record) -> str:
         """Blade of the ARK; must match [`BLADE_RE`][oarepo_ark.ark.BLADE_RE], hyphens are stripped later."""
-        return record.pid.pid_value  # ty: ignore[unresolved-attribute]
+        return record.pid.pid_value  # ty: ignore[missing-attribute]
 
     def read(self, identity: Identity, object_uuid: UUID) -> Any:
         """object_uuid (from the ARK PID) -> service result item; the service checks permissions.
